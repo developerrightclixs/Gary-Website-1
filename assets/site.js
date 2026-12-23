@@ -1,3 +1,7 @@
+/* SITE SETTING: once both sites are live, put the other site's web address between the quotes. */
+const OTHER_SITE_URL = "";
+if (OTHER_SITE_URL) document.querySelectorAll("[data-other-site]").forEach(a => { a.href = OTHER_SITE_URL; });
+
 /* SITE SETTING: put Gary's public email between the quotes to switch on story emails. */
 const CONTACT_EMAIL = "";
 
